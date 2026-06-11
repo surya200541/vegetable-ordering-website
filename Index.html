@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fresh Farm Vegetables</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Fresh Farm Vegetables</h1>
+    <p>Order fresh vegetables directly to your home</p>
+
+    <nav>
+        <a href="index.html">Home</a> |
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="order-form">
+    <h2>Place Your Order</h2>
+
+    <form id="orderForm">
+        <label>
+            Name:<br>
+            <input type="text" id="name" required>
+        </label><br><br>
+
+        <label>
+            Phone:<br>
+            <input type="tel" id="phone" required>
+        </label><br><br>
+
+        <label>
+            Address:<br>
+            <textarea id="address" rows="3" required></textarea>
+        </label><br><br>
+
+        <label>
+            Delivery Instructions:<br>
+            <textarea id="deliveryNote" rows="2"></textarea>
+        </label><br><br>
+
+        <h3>Select Vegetables</h3>
+        <div id="productsContainer"></div>
+
+        <div class="totalPrice">Total: ₹<span id="total">0</span></div><br>
+
+        <button type="submit">Order on WhatsApp</button>
+    </form>
+</section>
+
+<footer>
+    <p>Contact us on WhatsApp: <strong>7396228452</strong></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

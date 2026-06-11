@@ -1,0 +1,93 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f5fff5;
+    color: #333;
+}
+
+header {
+    background: linear-gradient(90deg, #2e7d32, #66bb6a);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 { margin: 0; font-size: 36px; }
+header p { margin-top: 10px; font-size: 18px; }
+
+header nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+header nav a:hover { text-decoration: underline; }
+
+.order-form {
+    padding: 30px 20px;
+    max-width: 600px;
+    margin: auto;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+#productsContainer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 15px;
+}
+
+.product {
+    width: 120px;
+    text-align: center;
+}
+
+.product img {
+    width: 100%;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+input.qty {
+    width: 50px;
+    margin-top: 5px;
+    text-align: center;
+}
+
+.totalPrice {
+    font-weight: bold;
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+button {
+    background: orange;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: darkorange;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: green;
+    color: white;
+    margin-top: 30px;
+}
